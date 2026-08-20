@@ -1,4 +1,18 @@
 # How could I create a simulated slurm server to practices Slurm Administrator?
+---
+## Instruction 
+
+To install this simulated cluster. Please clone this repo first and then `chmod` to allow execution permission for the file `install.sh`
+```bash
+git clone https://github.com/IntArchive/Slurm_server.git
+chmod +x install.sh 
+./install.sh
+```
+
+---
+
+## Explanation of `install.sh` 
+
 This Bash script automates the deployment of a **single-node Slurm cluster** inside a Google Colab environment. Its purpose is to provide a lightweight, local practice ground for learning Slurm (a popular HPC workload manager) without requiring access to a real multi-node supercomputer.
 
 Below is a step-by-step explanation of what the script does, why each part is necessary, and how you can use the resulting setup.
